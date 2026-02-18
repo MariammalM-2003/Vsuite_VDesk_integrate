@@ -1,0 +1,78 @@
+# =====================================
+# GENERAL
+# =====================================
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# =====================================
+# PYTHON / DJANGO (Backend)
+# =====================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Django
+*.sqlite3
+db.sqlite3
+media/
+staticfiles/
+
+# Environment variables
+.env
+.env.*
+
+# =====================================
+# NODE / REACT / EXPO (Frontend)
+# =====================================
+node_modules/
+frontend/node_modules/
+
+# Expo
+.expo/
+.expo-shared/
+
+# Build folders
+dist/
+build/
+frontend/dist/
+frontend/build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =====================================
+# ANDROID (React Native / Expo)
+# =====================================
+android/.gradle/
+android/build/
+android/app/build/
+
+# Local properties (contains SDK path)
+android/local.properties
+
+# Keystore files (VERY IMPORTANT)
+*.keystore
+*.jks
+
+# =====================================
+# IDE
+# =====================================
+.vscode/
+.idea/
+
+# =====================================
+# OS / SYSTEM
+# =====================================
+*.swp
+*.swo
